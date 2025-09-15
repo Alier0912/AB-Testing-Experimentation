@@ -48,7 +48,7 @@ ORDER BY 3 DESC
 
 *  What is the scope of our experiment?
 *  Variant A and Variant B (email versions).
-*   e want to know: which one really makes people act (open, click, buy)?”
+*   We want to know: which one really makes people act (open, click, buy)?”
 
 *MERTCIS TO TRACK*
 1.  Open Rate = total_opens / total_users
